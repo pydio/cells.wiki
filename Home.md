@@ -1,4 +1,5 @@
 <img src="images/PydioCellsColor.png" width="400" />
+![very good|222,222, 40%](images/PydioCellsColor.png)
 
 Welcome to the Pydio Cells wiki!
 
