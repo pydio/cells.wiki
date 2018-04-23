@@ -1,5 +1,7 @@
 [[images/PydioCellsColor.png]]
-<img src="images/PydioCellsColor.png" width="200" height="200" />
+<img src="images/PydioCellsColor.png" width="400" height="200" />
+
+
 Welcome to the Pydio Cells wiki!
 
 Here will be gathered all the guides that will help you install and use Pydio Cells.
