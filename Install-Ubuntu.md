@@ -3,15 +3,20 @@
 _In this guide, you will find all the steps required for you to have Pydio Cells running on an Ubuntu system. We will be covering the following versions: Ubuntu 14.04, Ubuntu 16.04 & Ubuntu 17._
 
 1. <a href="#requi">Requirements</a>
-1. <a href="#instal">Installation</a>
+1. <a href="#install">Installation</a>
   1. <a href="#u16">Ubuntu 16 and 17</a>
   1. <a href="#u14">Ubuntu 14</a>
 
 1. <a href="#final">Final Steps</a>
 1. <a href="#starting">Starting with Pydio Cells</a>
+1. <a href="#trouble">Troubleshooting</a>
+
+<a name= "requi" />
 
 ## Requirements
-<a name= "requi" />
+
+
+
 #### System
 
 We recommend that you have a fresh system without a webserver (apache2, nginx) but in case you still want to use yours do not forget to stop the webserver service.
@@ -31,7 +36,11 @@ For your database you can use MySQL 5.6 and above and for MariaDB you can use ve
 
 You can get the latest Pydio Cells binary [right here]().
 
+<a name= "install" />
+
 ## Installation
+
+<a name= "u16" />
 
 #### UBUNTU 16 & 17 :
 On both of those versions as they're not old, the installation process should be the easiest.
@@ -46,7 +55,7 @@ To install MySQL use : `sudo apt install mysql-server`
 or for mariaDB use : `sudo apt install mariadb-server`
 
 *if you missed a step during the installation process you can use `mysql_secure_installation` command to redo it again, it works for both*
-
+<a name= "u14" />
 #### UBUNTU 14 :
 
 ##### Install PHP
@@ -86,6 +95,8 @@ Additional guides for more informations :
 * [official mariaDB installation guide](https://downloads.mariadb.org/mariadb/repositories/#mirror=cnrs&distro=Ubuntu&distro_release=trusty--ubuntu_trusty&version=10.2)
 
 * [install mariaDB](https://www.vultr.com/docs/install-mariadb-on-ubuntu-14-04)
+
+<a name= "final" />
 
 ## Final steps
 
@@ -129,9 +140,10 @@ GRANT ALL PRIVILEGES ON pydio.* to 'cell'@'localhost';
 # Flush permission:
 FLUSH PRIVILEGES;
 ```
+<a name="starting" />
 
 ## Starting with Pydio
-<a name="starting" />
+
 First, give execution rights to the binary. For instance, you can use `sudo chmod u+x <binary>`.
 
 Then, to launch the installer, type: `./<binary> install`. For instance: `./cells install`.
@@ -164,6 +176,8 @@ If you have a warning because you're using php 5.5.9, don't worry and press next
 
 To stop Pydio you can press `ctrl + c` and then to start it again use this command
 `./<binary> start`, for instance `./cells start`.
+
+<a name="trouble" />
 
 ## Troubleshooting
 
