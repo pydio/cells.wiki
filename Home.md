@@ -56,7 +56,7 @@ Here are the guides that will help you use all the new features.
 
 To launch Pydio Cells as a **service** on Unix systems you can use this guide to set it up :
 
-* [Supervisor]()
+* [Supervisor](https://github.com/pydio/cells/wiki/supervisord-cells)
 
 ## Troubleshooting
 
