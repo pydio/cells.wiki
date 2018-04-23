@@ -8,6 +8,11 @@ Here will be gathered all the guides that will help you install and use Pydio Ce
 
 You will find here the installation guides for each supported system that will help you through all of the process starting from setting up your system to starting Pydio Cells and using it.
 
+You can download the Pydio cells Binary [with this link](),
+you can also use commands such as `wget http://some.url` or `curl http://some.url --output some.file
+` on your server to download it directly.
+
+
 To install Pydio Cells on UNIX systems use the following guides :
 * [Install Pydio Cells on Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
 
