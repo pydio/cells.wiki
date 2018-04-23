@@ -1,4 +1,4 @@
-* [Home](https://github.com/pydio/cells/wiki)
+* **[Home](https://github.com/pydio/cells/wiki)**
 
 **Installation on Unix Systems**
   * [Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
@@ -11,7 +11,7 @@
 **Using Docker**
   * [Docker Image](https://github.com/pydio/cells/wiki/Install-Docker)
 
-**Use Pydio Cells**
+**Using Pydio Cells**
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
 

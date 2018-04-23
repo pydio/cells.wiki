@@ -35,3 +35,5 @@ To launch Pydio Cells as a **service** on Unix systems you can use this guide to
 We will gather all the issues that might appear and how you can resolve them :
 
 * [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)
+
+## Miscellaneous 
