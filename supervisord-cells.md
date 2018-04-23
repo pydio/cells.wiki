@@ -70,7 +70,7 @@ Now you can monitor your program by using
 
 ```
 $ sudo supervisorctl
-cell                             RUNNING   pid 3365, uptime 1:10:26
+cells                             RUNNING   pid 3365, uptime 1:10:26
 supervisor>
 ```
 
@@ -87,7 +87,7 @@ long_script: started
 or the status :
 ```
 supervisor> status
-cell                             RUNNING   pid 3365, uptime 1:13:07
+cells                             RUNNING   pid 3365, uptime 1:13:07
 supervisor>
 ```
 use quit to leave the supervisor menu, and that should be it after all of those steps you should be able to have cells starting, auto-restarting by itself on background.
