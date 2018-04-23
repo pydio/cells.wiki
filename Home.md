@@ -1,28 +1,34 @@
-Welcome to the Pydio cells wiki!
+Welcome to the Pydio Cells wiki!
 
 [[images/cells_logo.png]]
 
-Here will be gathered all the guides that will help you easily install and use Pydio Cells.
+Here will be gathered all the guides that will help you install and use Pydio Cells.
 
 ## Installation Guides
 
-To install the Pydio Cells Binary on **Unix** systems you can use the following guides :
+You will find here the installation guides for each supported system that will help you through all of the process starting from setting up your system to starting Pydio Cells and using it.
 
-* [Install Pydio Cells on Ubuntu]()
+To install Pydio Cells on UNIX systems use the following guides :
+* [Install Pydio Cells on Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
 
-* [Install Pydio Cells on Debian]()
+* [Install Pydio Cells on Debian](https://github.com/pydio/cells/wiki/Install-Debian)
 
-* [Install Pydio Cells on Centos]()
+* [Install Pydio Cells on Centos](https://github.com/pydio/cells/wiki/Install-CentOS)
 
 
 To install Pydio Cells on **OSX** systems the following guide :
 
-* [Install Pydio Cells on MacOS]()
+* [Install Pydio Cells on MacOS](https://github.com/pydio/cells/wiki/Install-MacOS)
 
 
 To use a Pydio cells **Docker** Image you can use the following guide :
 
-* [Docker Image containing Pydio Cells]()
+* [Docker Image containing Pydio Cells](https://github.com/pydio/cells/wiki/Install-Docker)
+
+## Admin Guides
+Here are the guides that will help you use all the new features.
+
+* <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide Beta</a>
 
 ## Fine tunning
 
@@ -36,4 +42,4 @@ We will gather all the issues that might appear and how you can resolve them :
 
 * [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)
 
-## Miscellaneous 
+## Miscellaneous

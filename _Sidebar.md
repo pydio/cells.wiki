@@ -3,7 +3,7 @@
 **Installation on Unix Systems**
   * [Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
   * [Debian](https://github.com/pydio/cells/wiki/Install-Debian)
-  * [Centos](https://github.com/pydio/cells/wiki/Install-CentOS)
+  * [CentOS](https://github.com/pydio/cells/wiki/Install-CentOS)
 
 **Installation on OSX**
   * [macOS](https://github.com/pydio/cells/wiki/Install-MacOS)
@@ -15,4 +15,7 @@
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
 
+**Miscellaneous**
+
+* [Use Supervisor on Pydio Cells]()
 * [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)
