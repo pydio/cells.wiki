@@ -2,8 +2,8 @@
 
 We are will provide you with a simple configuration that will allow you to use Pydio Cells as a service in background instead of having all of it displaying on your terminal we are going to use Supervisor which helps monitor services and launch them as a background services.
 
-1. [Ubuntu]()
-2. [CentOS]()  
+1. [Ubuntu](https://github.com/pydio/cells/wiki/supervisord-cells#ubuntu)
+2. [CentOS](https://github.com/pydio/cells/wiki/supervisord-cells#centos)  
 3. [Debian]()
 
 ## Ubuntu
@@ -94,7 +94,7 @@ use quit to leave the supervisor menu, and that should be it after all of those 
 
 ## CentOS
 
-## 4 Monitoring Pydio Cells' services by Supervisord
+## Monitoring Pydio Cells' services by Supervisord
 
 - Install supervisor: `yum install supervisor`
 - Create a new file /etc/supervisord.d/cell.ini with following content:
@@ -137,3 +137,5 @@ stderr_logfile=/home/cell/.config/Pydio/Server/logs/cell_err.log        ; stderr
 
 You can test this config by restarting the machine and **Pydio Cells** now is launched by supervisord. To watch the output, try this command:
 `tail -f /home/cell/.config/Pydio/Server/logs/cell.out`
+
+## Debian
