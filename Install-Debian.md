@@ -3,9 +3,10 @@
 _This document will guide you through steps to have Pydio Cells configured and running on debian 8 and 9._
 
 1. [Requirements](https://github.com/pydio/cells/wiki/Install-Debian#requirements)
-2.[Installation](https://github.com/pydio/cells/wiki/Install-Debian#requirements)
-3.[Pydio Cells Installation](https://github.com/pydio/cells/wiki/Install-Debian#pydio-cells-installation)
-4.[Troubleshooting](https://github.com/pydio/cells/wiki/Install-Debian#troubleshooting)
+2. [Installation](https://github.com/pydio/cells/wiki/Install-Debian#requirements)
+3. [Pydio Cells Installation](https://github.com/pydio/cells/wiki/Install-Debian#pydio-cells-installation)
+4. [Troubleshooting](https://github.com/pydio/cells/wiki/Install-Debian#troubleshooting)
+
 ## Requirements
 
 #### System
