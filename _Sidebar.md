@@ -1,17 +1,17 @@
 * [Home](https://github.com/pydio/cells/wiki)
 
-* Installation on Unix Systems
+**Installation on Unix Systems**
   * [Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
   * [Debian](https://github.com/pydio/cells/wiki/Install-Debian)
   * [Centos](https://github.com/pydio/cells/wiki/Install-CentOS)
 
-* Installation on OSX
+**Installation on OSX**
   * [macOS](https://github.com/pydio/cells/wiki/Install-MacOS)
 
-* Using Docker
+**Using Docker**
   * [Docker Image](https://github.com/pydio/cells/wiki/Install-Docker)
 
-
+**Use Pydio Cells**
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
 
