@@ -1,6 +1,6 @@
 Welcome to the Pydio Cells wiki!
 
-[[images/cells_logo.png]]
+[[images/PydioCellsColor.png]]
 
 Here will be gathered all the guides that will help you install and use Pydio Cells.
 
