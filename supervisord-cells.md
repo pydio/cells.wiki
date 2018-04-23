@@ -4,7 +4,7 @@ We are will provide you with a simple configuration that will allow you to use P
 
 1. [Ubuntu](https://github.com/pydio/cells/wiki/supervisord-cells#ubuntu)
 2. [CentOS](https://github.com/pydio/cells/wiki/supervisord-cells#centos)  
-3. [Debian]()
+3. [Debian](https://github.com/pydio/cells/wiki/supervisord-cells#debian)
 
 ## Ubuntu
 We will show you a simple Ubuntu configuration for Supervisor that will help you launch Pydio Cells as a background service.
