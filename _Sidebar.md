@@ -15,4 +15,4 @@
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
 
-* [Troubleshooting]()
+* [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)

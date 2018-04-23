@@ -3,7 +3,7 @@ Welcome to the cells wiki!
 [[images/cells_image.png]]
 
 For the Pydio cells beta we are going to gather all the guides that will help you install it.
-
+## Installation Guides
 To install the Pydio Cells Binary on **Unix** systems you can use the following guides :
 
 * [Install Pydio Cells on Ubuntu]()
@@ -22,6 +22,14 @@ To use a Pydio cells **Docker** Image you can use the following guide :
 
 * [Docker Image containing Pydio Cells]()
 
+## Fine tunning
+
 To launch Pydio Cells as a **service** on Unix systems you can use this guide to set it up :
 
 * [Supervisor]()
+
+## Troubleshooting
+
+We will gather all the issues that might appear and how you can resolve them :
+
+* [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)
