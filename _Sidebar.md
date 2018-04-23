@@ -9,8 +9,10 @@
   * [Mac os](https://github.com/pydio/cells/wiki/Install-MacOS)
 
 * Using Docker
-  * [image](https://github.com/pydio/cells/wiki/Install-Docker)
+  * [Docker Image](https://github.com/pydio/cells/wiki/Install-Docker)
 
 
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
+
+* []()
