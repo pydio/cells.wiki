@@ -1,1 +1,1 @@
-Pydio
+Pydio Cells
