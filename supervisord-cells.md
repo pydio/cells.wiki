@@ -18,10 +18,10 @@ First you need supervisor installed to do that you can use the following command
 then after the installation make sure that supervisor is started :
 * `sudo service supervisor status`
 
-and if it's needed to start it use :
+and if it's needed, start it with :
 * `sudo service supervisor start`
 
-now you must add **cells** (the binary) to a supervisor conf file.
+Now you must add **cells** (the binary) to a supervisor conf file.
 First create a file that must be located here `/etc/supervisor/conf.d/<the-file>.conf` named(for example) `cells.conf`, then you must add this (don't forget to change the `<path>`, and `user=` depending on your setup)
 
 ```
@@ -57,7 +57,7 @@ stderr_logfile=$HOME/.config/Pydio/Server/logs/cell_err.log        ; stderr log 
 
 ```
 
-*Be advised that if you didn't put the rights values for `<path>` and `user=` there might be an issue*
+*Be advised that if you didn't put the right values for `<path>` and `user=` there might be an issue*
 
 After that inform supervisor that it should now monitor this new program by using the following command :
 * `sudo supervisorctl reread` (it will do it for every .conf file located within /etc/supervisor/conf.d )
