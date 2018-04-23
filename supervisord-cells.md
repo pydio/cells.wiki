@@ -136,5 +136,3 @@ stderr_logfile=/home/cell/.config/Pydio/Server/logs/cell_err.log        ; stderr
 
 You can test this config by restarting the machine and **Pydio Cells** now is launched by supervisord. To watch the output, try this command:
 `tail -f /home/cell/.config/Pydio/Server/logs/cell.out`
-
-## Debian
