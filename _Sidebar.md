@@ -1,5 +1,3 @@
-sidebar
-
 * [Home]()
 
 * Installation
