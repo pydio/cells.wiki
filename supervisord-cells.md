@@ -91,3 +91,49 @@ cell                             RUNNING   pid 3365, uptime 1:13:07
 supervisor>
 ```
 use quit to leave the supervisor menu, and that should be it after all of those steps you should be able to have cells starting, auto-restarting by itself on background.
+
+## CentOS
+
+## 4 Monitoring Pydio Cells' services by Supervisord
+
+- Install supervisor: `yum install supervisor`
+- Create a new file /etc/supervisord.d/cell.ini with following content:
+
+```
+[program:cell]
+command=/home/cell/pydio start
+directory=/home/cell       ; directory to cwd to before exec (def no cwd)
+;umask=022                     ; umask for process (default None)
+;priority=999                  ; the relative start priority (default 999)
+autostart=true                ; start at supervisord start (default: true)
+autorestart=unexpected        ; whether/when to restart (default: unexpected)
+startsecs=15                   ; number of secs prog must stay running (def. 1)
+startretries=5                ; max # of serial start failures (default 3)
+exitcodes=0,2                 ; 'expected' exit codes for process (default 0,2)
+stopsignal=QUIT               ; signal used to kill process (default TERM)
+stopwaitsecs=10               ; max num secs to wait b4 SIGKILL (default 10)
+stopasgroup=false             ; send stop signal to the UNIX process group (default false)
+;killasgroup=false             ; SIGKILL the UNIX process group (def false)
+user=cell                 ; setuid to this UNIX account to run the program
+
+redirect_stderr=true          ; redirect proc stderr to stdout (default false)
+stdout_logfile=/home/cell/.config/Pydio/Server/logs/cell.out
+stdout_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
+stdout_logfile_backups=10     ; # of stdout logfile backups (default 10)
+stdout_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
+;stdout_events_enabled=false   ; emit events on stdout writes (default false)
+stderr_logfile=/home/cell/.config/Pydio/Server/logs/cell_err.log        ; stderr log path, NONE for none; default AUTO
+;stderr_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
+;stderr_logfile_backups=10     ; # of stderr logfile backups (default 10)
+;stderr_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
+;stderr_events_enabled=false   ; emit events on stderr writes (default false)
+;environment=TMPDIR="/tmp",B="2"       ; process environment additions (def no adds)
+;serverurl=AUTO                ; override serverurl computation (childutils)
+```
+
+- Enable supervisor start with system `systemctl enable supervisor && systemctl start supervisor`
+- Update new program to supervisor: `supervisorctl update`
+- Start cell program in supervisor: `supervisorctl start cell `
+
+You can test this config by restarting the machine and **Pydio Cells** now is launched by supervisord. To watch the output, try this command:
+`tail -f /home/cell/.config/Pydio/Server/logs/cell.out`
