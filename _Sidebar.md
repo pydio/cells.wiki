@@ -16,7 +16,5 @@
 **Miscellaneous**
 
 * [Use Supervisor on Pydio Cells](https://github.com/pydio/cells/wiki/supervisord-cells)
-
 * [Docker Image](https://github.com/pydio/cells/wiki/Install-Docker)
-
 * [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)
