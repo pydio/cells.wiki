@@ -1,5 +1,7 @@
 Welcome to the cells wiki!
 
+[[images/cells_image]]
+
 For the Pydio cells beta we are providing you with all those guides that will help you install and use Pydio Cells on all the Systems listed below.
 
 To install Pydio Cells on **Unix** system you can use the following guides :
