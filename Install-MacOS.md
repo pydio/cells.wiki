@@ -41,7 +41,7 @@ You can download the latest binary [here](download.pydio.com)
 
 You can only use those ports if you are connected as a root user.
 
-By default, Apache is running on macOS, so you need to ensure that it is - or no other webservers - are bound to this port.
+By default, Apache is running on macOS, so you need to ensure that it - or no other webservers - is bound to these ports.
 
 To stop the default Apache, you can use : 
 
