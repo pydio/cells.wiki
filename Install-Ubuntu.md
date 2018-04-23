@@ -3,9 +3,9 @@
 _In this guide, you will find all the steps required for you to have Pydio Cells running on an Ubuntu system. We will be covering the following versions: Ubuntu 14.04, Ubuntu 16.04 & Ubuntu 17.10._
 
 1. <a href="#requi">Requirements</a>
-1. <a href="#install">Installation</a>
-  * <a href="#u16">Ubuntu 16 and 17</a>
-  * <a href="#u14">Ubuntu 14</a>
+2. <a href="#install">Installation</a>
+  1. <a href="#u16">Ubuntu 16 and 17</a>
+  1. <a href="#u14">Ubuntu 14</a>
 3. <a href="#final">Final Steps</a>
 4. <a href="#starting">Starting with Pydio Cells</a>
 5. <a href="#trouble">Troubleshooting</a>
