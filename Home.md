@@ -1,4 +1,3 @@
-[[images/PydioCellsColor.png]]
 <img src="images/PydioCellsColor.png" width="400" height="200" />
 
 
