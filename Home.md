@@ -11,7 +11,7 @@ Here's the list of requirements that you should follow to be able to use Pydio C
 ### Hardware Requirements
 To use Pydio Cells we recommend that you have atleast :
 
-* 4GB RAM (2GB could work but you should have no other heavy programs running)
+* 4GB RAM (2GB could work but it's too close for comfort)
 * 2 cores CPU
 
 ### Software Requirements
@@ -20,11 +20,12 @@ To install and use Pydio Cells you should follow this list of requirements :
 * PHP 7 (PHP 5.5.9 is still supported but not advised)
 * Database (MySQL 5.6.4 or later, MariaDB 10.2 or later)
 * PHP-FPM 7.0 or later
+* and the following php packages : `gd`, `intl`, `curl` and `dom`.
 
 
 ## Installation Guides
 
-You will find here the installation guides for each supported system that will help you through all of the process starting from setting up your system to starting Pydio Cells and using it.
+You will find here the installation guides for each supported system that will help you through all of the process such as starting to setting up your system to starting Pydio Cells and using it.
 
 You can download the Pydio cells Binary [with this link](),
 you can also use commands such as `wget http://some.url` or `curl http://some.url --output some.file` on your server to download it directly.
