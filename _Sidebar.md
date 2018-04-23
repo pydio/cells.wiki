@@ -13,4 +13,4 @@
 
 
 
-* [Admin guide] ( https://github.com/pydio/cells/wiki/Admin-Guide-(Beta) )
+* <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
