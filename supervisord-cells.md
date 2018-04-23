@@ -90,3 +90,4 @@ supervisor> status
 cell                             RUNNING   pid 3365, uptime 1:13:07
 supervisor>
 ```
+use quit to leave the supervisor menu, and that should be it after all of those steps you should be able to have cells starting, auto-restarting by itself on background.

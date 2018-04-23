@@ -17,5 +17,5 @@
 
 **Miscellaneous**
 
-* [Use Supervisor on Pydio Cells]()
+* [Use Supervisor on Pydio Cells](https://github.com/pydio/cells/wiki/supervisord-cells)
 * [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)
