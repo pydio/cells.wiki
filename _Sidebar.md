@@ -1,6 +1,5 @@
 * [Home](https://github.com/pydio/cells/wiki)
 
-* Installation
 * Unix Systems
   * [Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
   * [Debian](https://github.com/pydio/cells/wiki/Install-Debian)

@@ -2,8 +2,16 @@
 
 _In this guide, you will find all the steps required for you to have Pydio Cells running on an Ubuntu system. We will be covering the following versions: Ubuntu 14.04, Ubuntu 16.04 & Ubuntu 17._
 
-## Requirements
+1. <a href="#requi">Requirements</a>
+1. <a href="#instal">Installation</a>
+  1. <a href="#u16">Ubuntu 16 and 17</a>
+  1. <a href="#u14">Ubuntu 14</a>
 
+1. <a href="#final">Final Steps</a>
+1. <a href="#starting">Starting with Pydio Cells</a>
+
+## Requirements
+<a name= "requi" />
 #### System
 
 We recommend that you have a fresh system without a webserver (apache2, nginx) but in case you still want to use yours do not forget to stop the webserver service.
@@ -123,7 +131,7 @@ FLUSH PRIVILEGES;
 ```
 
 ## Starting with Pydio
-
+<a name="starting" />
 First, give execution rights to the binary. For instance, you can use `sudo chmod u+x <binary>`.
 
 Then, to launch the installer, type: `./<binary> install`. For instance: `./cells install`.
