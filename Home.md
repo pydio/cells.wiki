@@ -1,7 +1,5 @@
 <img src="images/PydioCellsColor.png" width="400" />
 
-![](images/PydioCellsColor.png | width=100)
-
 Welcome to the Pydio Cells wiki!
 
 Here you will find gathered all the guides that will help you install and use Pydio Cells.
