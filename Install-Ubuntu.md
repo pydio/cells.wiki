@@ -6,9 +6,9 @@ _In this guide, you will find all the steps required for you to have Pydio Cells
 1. <a href="#install">Installation</a>
   * <a href="#u16">Ubuntu 16 and 17</a>
   * <a href="#u14">Ubuntu 14</a>
-1. <a href="#final">Final Steps</a>
-1. <a href="#starting">Starting with Pydio Cells</a>
-1. <a href="#trouble">Troubleshooting</a>
+3. <a href="#final">Final Steps</a>
+4. <a href="#starting">Starting with Pydio Cells</a>
+5. <a href="#trouble">Troubleshooting</a>
 
 <a name= "requi" />
 
