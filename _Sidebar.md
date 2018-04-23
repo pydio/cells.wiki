@@ -6,15 +6,12 @@
   * [CentOS](https://github.com/pydio/cells/wiki/Install-CentOS)
   * [macOS](https://github.com/pydio/cells/wiki/Install-MacOS)
 
-
-
-
 **Admin Guides**
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide (datasource etc...)</a>
 
 **Miscellaneous**
 
-* [Use Supervisor on Pydio Cells](https://github.com/pydio/cells/wiki/supervisord-cells)
+* [Use Supervisor with Pydio Cells](https://github.com/pydio/cells/wiki/supervisord-cells)
 * [Docker Image](https://github.com/pydio/cells/wiki/Install-Docker)
 * [Troubleshooting](https://github.com/pydio/cells/wiki/troubleshooting)

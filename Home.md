@@ -3,7 +3,24 @@
 
 Welcome to the Pydio Cells wiki!
 
-Here will be gathered all the guides that will help you install and use Pydio Cells.
+Here you will find gathered all the guides that will help you install and use Pydio Cells.
+
+## Hardware & Software Requirements
+Here's the list of requirements that you should follow to be able to use Pydio Cells in the best conditions possible.
+
+### Hardware Requirements
+To use Pydio Cells we recommend that you have atleast :
+
+* 4GB RAM (2GB could work but you should have no other heavy programs running)
+* 2 cores CPU
+
+### Software Requirements
+To install and use Pydio Cells you should follow this list of requirements :
+
+* PHP 7 (PHP 5.5.9 is still supported but not advised)
+* Database (MySQL 5.6.4 or later, MariaDB 10.2 or later)
+* PHP-FPM 7.0 or later
+
 
 ## Installation Guides
 
