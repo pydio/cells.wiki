@@ -2,12 +2,11 @@
 
 We will provide you with a simple configuration that will allow you to use Pydio Cells as a service in background instead of having it on foreground we are going to use Supervisor which helps monitor programs and launch them as a background services.
 
-1. [Ubuntu](https://github.com/pydio/cells/wiki/supervisord-cells#ubuntu)
+1. [Ubuntu and Debian](https://github.com/pydio/cells/wiki/supervisord-cells#ubuntu)
 2. [CentOS](https://github.com/pydio/cells/wiki/supervisord-cells#centos)  
-3. [Debian](https://github.com/pydio/cells/wiki/supervisord-cells#debian)
 
-## Ubuntu
-We will show you a simple Ubuntu configuration for Supervisor that will help you launch Pydio Cells as a background service.
+## Ubuntu and Debian
+We will show you a simple Ubuntu & Debian configuration for Supervisor that will help you launch Pydio Cells as a background service.
 
 ### Requirements
 
