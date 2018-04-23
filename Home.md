@@ -1,4 +1,4 @@
-<img src="images/PydioCellsColor.png" width="400" height="200" />
+<img src="images/PydioCellsColor.png" width="400" />
 
 
 Welcome to the Pydio Cells wiki!
