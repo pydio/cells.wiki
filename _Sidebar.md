@@ -6,7 +6,7 @@
   * [Centos](https://github.com/pydio/cells/wiki/Install-CentOS)
 
 * Installation on OSX
-  * [Mac os](https://github.com/pydio/cells/wiki/Install-MacOS)
+  * [macOS](https://github.com/pydio/cells/wiki/Install-MacOS)
 
 * Using Docker
   * [Docker Image](https://github.com/pydio/cells/wiki/Install-Docker)

@@ -1,9 +1,11 @@
-Welcome to the cells wiki!
+Welcome to the Pydio cells wiki!
 
-[[images/cells_image.png]]
+[[images/cells_logo.png]]
 
-For the Pydio cells beta we are going to gather all the guides that will help you install it.
+Here will be gathered all the guides that will help you easily install and use Pydio Cells.
+
 ## Installation Guides
+
 To install the Pydio Cells Binary on **Unix** systems you can use the following guides :
 
 * [Install Pydio Cells on Ubuntu]()
