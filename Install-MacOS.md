@@ -111,4 +111,4 @@ To stop Pydio you can press `ctrl + c` and then to start it again use this comma
 
 * The database ervice might not be started, you can look at its status using : `brew services list` and then `brew services start mysql` if needed.
 
-* You can look at the webserver's error file located in `~/.config/pydio/server/logs/caddy_errors.log`.
+* You can look at the webserver's error file located in `~/.config/pydio/cells/logs/caddy_errors.log`.
