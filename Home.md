@@ -23,11 +23,7 @@ You need to have the following tools installed and setup :
 
 ## Installation Guides
 
-You will find the links to the installation guides of each supported system. They will help you go through all steps from setting up to starting Pydio Cells and using it.
-
-You can download the Pydio cells Binary [with this link](),
-you can also use commands such as `wget http://some.url` or `curl http://some.url --output some.file` on your server to download it directly.
-
+Below are the links to the installation guides of each currently supported system. They will help you go through all steps from setting up to starting Pydio Cells and using it.
 
 To install Pydio Cells on UNIX systems, use the following guides :
 * [Install Pydio Cells on Ubuntu](https://github.com/pydio/cells/wiki/Install-Ubuntu)
