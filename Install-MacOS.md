@@ -39,7 +39,7 @@ Download the latest Pydio Cells binary [from this link](https://download.pydio.c
 
 #### Port 80 & 443
 
-You can only use these ports if you are connected as a root user.
+You can only use these ports if you are connected as root.
 
 By default, Apache is running on macOS, so you need to ensure that it - or no other webservers - is bound to these ports.
 
