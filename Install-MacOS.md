@@ -35,7 +35,10 @@ or
 
 #### Pydio
 
-Download the latest Pydio Cells binary [from this link](https://download.pydio.com/pub/cells/release/0.9.0/darwin-amd64/cells)
+```
+wget https://download.pydio.com/pub/cells/release/0.9.0/darwin-amd64/cells
+chmod +x cells
+```
 
 #### Port 80 & 443
 
