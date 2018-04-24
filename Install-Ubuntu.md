@@ -189,4 +189,4 @@ To stop Pydio you can press `ctrl + c` and then to start it again use this comma
 
 * Forgot to change the `listen.owner=` or `listen.group=` located in ``<php-fpm path>/pool.d/www.conf`` for the UNIX socket users.
 
-* You can look at the webserver's error file located in `~/.config/pydio/server/logs/caddy_errors.log`.
+* You can look at the webserver's error file located in `~/.config/pydio/cells/logs/caddy_errors.log`.
