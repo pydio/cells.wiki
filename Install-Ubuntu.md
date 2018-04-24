@@ -33,7 +33,7 @@ For your database you can use MySQL 5.6 and above and for MariaDB you can use ve
 
 #### Pydio
 
-You can get the latest Pydio Cells binary [right here]().
+Download the latest Pydio Cells binary [from this link](https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells).
 
 <a name= "install" />
 
