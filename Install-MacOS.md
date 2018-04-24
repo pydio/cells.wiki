@@ -35,7 +35,7 @@ or
 
 #### Pydio
 
-You can download the latest binary [here](download.pydio.com)
+Download the latest Pydio Cells binary [from this link](https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells)
 
 #### Port 80 & 443
 
