@@ -47,7 +47,7 @@ To stop the default Apache, you can use :
 
 ```sudo apachectl stop```
 
-To prevent Apache from starting at launch, you can use :
+To prevent Apache from starting during launch, you may use :
 
 ```sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist```
 
