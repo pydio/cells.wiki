@@ -138,11 +138,13 @@ sudo systemctl start rh-php71-php-fpm
 
 After having installed both php-fpm and database services, you can now install and configure Pydio Cells.
 
-Log in or switch to **cell** user, then get binary file from pydio web site.
+Log in or switch to **cell** user. 
+
+Download the latest Pydio Cells binary [from this link](https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells).
 
 ```
 cd /home/cell
-wget http://linktodownload/pydio
+wget https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells
 ```
 Change owner of the binary file:  `chown cell:cell pydio`.
 Add executable right to this file:  `chmod u+x pydio `
