@@ -140,14 +140,10 @@ After having installed both php-fpm and database services, you can now install a
 
 Log in or switch to **cell** user. 
 
-Download the latest Pydio Cells binary [from this link](https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells).
-
 ```
-cd /home/cell
 wget https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells
+chmod +x cells
 ```
-Change owner of the binary file:  `chown cell:cell pydio`.
-Add executable right to this file:  `chmod u+x pydio `
 
 ### 3.1 Setup Pydio Cells
 
