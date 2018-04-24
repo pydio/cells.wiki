@@ -38,10 +38,6 @@ To install Pydio Cells on **OSX** systems, use the following guide :
 * [Install Pydio Cells on MacOS](https://github.com/pydio/cells/wiki/Install-MacOS)
 
 
-To use a Pydio cells **Docker** Image, use the following guide :
-
-* [Docker Image containing Pydio Cells](https://github.com/pydio/cells/wiki/Install-Docker)
-
 ## Admin Guides
 Here are the guides that will help you use all the new features.
 
