@@ -25,7 +25,7 @@ We recommend that you use PHP 7. PHP version 5 can do the work too.
 
 #### Pydio
 
-You can get the latest Pydio Cells binary [right here]().
+Download the latest Pydio Cells binary [from this link](https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells).
 
 ## Requirements installation
 
