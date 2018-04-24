@@ -47,7 +47,7 @@ Here are the guides that will help you use all the new features.
 
 * <a href="https://github.com/pydio/cells/wiki/Admin-Guide-(Beta)">Admin Guide</a>
 
-## Fine tunning
+## Fine tuning
 
 To launch Pydio Cells as a **service** on Unix systems you can use this guide to set it up :
 
