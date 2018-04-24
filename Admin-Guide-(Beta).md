@@ -1,11 +1,11 @@
 ## Pydio cells
 
-A lot has changed between Pydio 8 and Pydio Cells we will guide through all of the new features.
+A lot has changed between Pydio 8 and Pydio Cells. We will guide through all of the new features.
 
 ## Storage
-In Pydio Cells storage has changed completely, in comparison with Pydio 8 to store data you had to mount the storage to your server and then create a workspace with the path leading to that storage.
+In Pydio Cells storage has completely changed. In comparison, with Pydio 8, you had to mount the storage to your server to store data and then create a workspace using the path to that storage.
 
-Now with Pydio Cells the workflow has changed you create a Datasource that will be used to store the data and then you can create your workspaces etc...
+Now with Pydio Cells the workflow has changed. You create a datasource that will be used to store the data and then you can create your workspaces etc...
 
 ### Datasources
 
@@ -47,7 +47,7 @@ For the `Local file System` :
 be wary that it's really heavy on the CPU so for a smooth experience have plenty of resources.
 
 
-For the `Remote Object Storage (S3)` it requires different fields such as :
+The `Remote Object Storage (S3)` requires different fields such as :
 
 * **Bucket name** : the name of the bucket created to store the data of Pydio.
 
@@ -61,7 +61,7 @@ For the `Remote Object Storage (S3)` it requires different fields such as :
 
 ### Workspaces
 
-In Pydio Cells workspaces should work the same way they used to in Pydio 8 the only changes are how drivers are managed, because we are using **Datasources** you can allocate a single or multiple nodes, to a workspace.
+Pydio Cells workspaces work the same way they used to in Pydio 8. The only changes are how drivers are managed. Because we are using **Datasources**, you can allocate a single or multiple nodes, to a workspace.
 
 To create a workspace go to ** Data Management > Workspaces ** then click on the top right button **+WORKSPACE** then :
 
@@ -79,24 +79,24 @@ To create a workspace go to ** Data Management > Workspaces ** then click on the
 
 ### Cells
 
-Cells is the new way of sharing data with Pydio Cells you can now easily share and manage data with multiple users/groups, the principle of cells is that you create a cell which is a new space that enables you to share, you can attach one or multiple folders to it and it can expand as much as you want.
+Cells is the new way of sharing data with Pydio Cells. You can now easily share and manage data with multiple users/groups. A cell is a new space that enables you to share, attach one or multiple folders to it and expand it as much as you want.
 
 ### Using Cells
 
-To create cells you have 2 ways.
+There are two ways to create cells.
 
-Then we shall begin, to create a cell go to your **HOME** page then on the left bar you will have menu named **Cells** there is on it's right a cell icon with a **+** click on it then you will have a new menu opening :
+The main way is by going to your **HOME** page and finding the **Cells** menu on the left sidebar. Click on the **+** icon to have a new menu opening :
 
 #### Create a Cell :
 
-* **Title** : the name that you cell will be seen as.
+* **Title** : the name for the cell.
 * **Description** : you can add a short Description of your cell.
 
 Press **Next**
 
-* **Users/groups** : You can now choose a single or multiple groups/users that you want to have access to this cell you can also choose how they can interact within it.
+* **Users/groups** : You can now choose a single or multiple groups/users that will have access to this cell. You can also choose how they can interact within it.
 
-* **Add an existing Folder** : you can either choose an existing folder and the cell will
+* **Add an existing Folder** : You can either choose an existing folder and the cell will
 be created within this folder or let Pydio create an empty folder for you.
 
 **Go** now your cell is created.
