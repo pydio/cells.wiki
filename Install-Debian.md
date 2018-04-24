@@ -197,7 +197,7 @@ After the install is successfully done, if you ever have to stop Pydio Cells and
 
 * Forgot to change the `listen.owner=` or `listen.group=` located in ``<php-fpm path>/pool.d/www.conf`` for the UNIX socket users.
 
-* You can look at the webserver's error file located in `~/.config/Pydio/Server/log`.
+* You can look at the webserver's error file located in `~/.config/pydio/cells/logs`.
 
 * _/lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.14' not found_ :
 The version of libc6 is outdated. Run these commands to upgrade it.
