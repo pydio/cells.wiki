@@ -201,7 +201,7 @@ You will find all config files/data in directory home of **cell** user:
 
 ```
 [program:cell]
-command=/home/cell/pydio start
+command=/home/cell/cells start
 directory=/home/cell       ; directory to cwd to before exec (def no cwd)
 ;umask=022                     ; umask for process (default None)
 ;priority=999                  ; the relative start priority (default 999)
