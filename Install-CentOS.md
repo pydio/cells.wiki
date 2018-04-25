@@ -98,9 +98,9 @@ In order to create a new user and its home directory, execute this command:
 
 There is no available configuration of SELinux for Pydio Cells. Please make sure that SELinux is disabled or running in permissive mode.
 
-To temporary disable selinux: `setenforce 0`.
+To temporary disable SELinux: `sudo setenforce 0`.
 
-You can also permanently disable selinux in `/etc/selinux/config`.
+You can also permanently disable SELinux in `/etc/selinux/config`.
 
 ## 2 PHP-FPM
 
