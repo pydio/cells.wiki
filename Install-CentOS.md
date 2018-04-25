@@ -188,13 +188,11 @@ Next time, please use this command to start pydio:
 
 You will find all config files/data in directory home of **cell** user:
 
-**Caddy file**: /home/cell/.config/Pydio/Server/Caddyfile
+**Config of all services of** **Pydio Cells**: /home/cell/.config/pydio/cells/pydio.json
 
-**Config of all services of** **Pydio Cells**: /home/cell/.config/Pydio/Server/pydio.json
+**Data**: /home/cell/.config/pydio/cells/data
 
-**Data**: /home/cell/.config/Pydio/Server/data
-
-**PHP files for frontend**: /home/cell/.config/Pydio/Server/static/pydio
+**PHP files for frontend**: /home/cell/.config/pydio/cells/static/pydio
 
 ## 4 Monitoring Pydio Cells' services by Supervisord
 
@@ -219,12 +217,12 @@ stopasgroup=false             ; send stop signal to the UNIX process group (defa
 user=cell                 ; setuid to this UNIX account to run the program
 
 redirect_stderr=true          ; redirect proc stderr to stdout (default false)
-stdout_logfile=/home/cell/.config/Pydio/Server/logs/cell.out
+stdout_logfile=/home/cell/.config/pydio/cells/logs/cell.out
 stdout_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
 stdout_logfile_backups=10     ; # of stdout logfile backups (default 10)
 stdout_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
 ;stdout_events_enabled=false   ; emit events on stdout writes (default false)
-stderr_logfile=/home/cell/.config/Pydio/Server/logs/cell_err.log        ; stderr log path, NONE for none; default AUTO
+stderr_logfile=/home/cell/.config/pydio/cells/logs/cell_err.log        ; stderr log path, NONE for none; default AUTO
 ;stderr_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
 ;stderr_logfile_backups=10     ; # of stderr logfile backups (default 10)
 ;stderr_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
@@ -238,7 +236,7 @@ stderr_logfile=/home/cell/.config/Pydio/Server/logs/cell_err.log        ; stderr
 - Start cell program in supervisor: `supervisorctl start cell `
 
 You can test this config by restarting the machine and **Pydio Cells** now is launched by supervisord. To watch the output, try this command:
-`tail -f /home/cell/.config/Pydio/Server/logs/cell.out`
+`tail -f /home/cell/.config/pydio/cells/logs/cell.out`
 
 ## 5 Troubleshooting
 
