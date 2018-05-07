@@ -8,7 +8,7 @@ In this section you will find the guides to helping you install and use Pydio Ce
 Below is the list of requirements you should meet to use Pydio Cells in the best possible conditions.
 
 ### Hardware Requirements
-We recommend you have at least :
+We recommend that you have at least :
 
 * 4GB RAM (2GB would work but a bit too close for comfort)
 * 2 cores CPU
