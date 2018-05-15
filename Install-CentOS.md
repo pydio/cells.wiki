@@ -7,7 +7,8 @@ _In this guide, we will take you trought all the steps required for you to have 
 1. [PHP-FPM](https://github.com/pydio/cells/wiki/Install-CentOS#2-php-fpm)
 1. [Installation and configuration of Pydio Cells](https://github.com/pydio/cells/wiki/Install-CentOS#3-installation-and-configuration-of-pydio-cells)
 1. [Monitoring Pydio Cells' services by Supervisord](https://github.com/pydio/cells/wiki/Install-CentOS#4-monitoring-pydio-cells-services-by-supervisord)
-1. [Troubleshooting](https://github.com/pydio/cells/wiki/Install-CentOS#5-troubleshooting)
+1. [Configure cells with systemd service](https://github.com/pydio/cells/wiki/Install-CentOS#5-configure-cells-with-systemd-service)
+1. [Troubleshooting](https://github.com/pydio/cells/wiki/Install-CentOS#6-troubleshooting)
 
 ## 1. System requirements
 
