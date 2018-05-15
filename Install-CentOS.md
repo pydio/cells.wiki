@@ -12,7 +12,7 @@ _In this guide, we will take you trought all the steps required for you to have 
 ## 1. System requirements
 
 - A machine with CentOS / RHEL 7
-- RAM: 4G
+- RAM: 2G (4G is recommended)
 - Database (MySQL 5.6.4 or later, MariaDB 10.2 or later)
 - PHP-FPM 7.0 or later
 
@@ -74,25 +74,25 @@ It's now time to create a user and a database for Cells.
 # Go to mysql mode
 sudo mysql -u root
 # Create new user and set password
-CREATE USER 'cell'@'localhost' IDENTIFIED BY 'cell';
-UPDATE mysql.user SET Password=PASSWORD('your-password-here') WHERE USER='cell' AND Host='localhost';
+CREATE USER 'pydio'@'localhost' IDENTIFIED BY 'pydio';
+UPDATE mysql.user SET Password=PASSWORD('your-password-here') WHERE USER='pydio' AND Host='localhost';
 # Create new database
-CREATE DATABASE pydio;
+CREATE DATABASE cells;
 # Grant permission
-GRANT ALL PRIVILEGES ON pydio.* to 'cell'@'localhost';
+GRANT ALL PRIVILEGES ON cells.* to 'pydio'@'localhost';
 # Flush permission:
 FLUSH PRIVILEGES;
 ```
 
 ### 1.3 Creation of dedicated system account for Pydio Cells
 
-It's highly recommend to run Pydio Cells with a dedicated `cell` user.
+It's highly recommend to run Pydio Cells with a dedicated `pydio` user.
 
-In this how-to, we use **cell** and its home directory **/home/cell**.
+In this how-to, we use **pydio** and its home directory **/home/pydio**.
 
 In order to create a new user and its home directory, execute this command:
 
-`sudo useradd -m cell `
+`sudo useradd -m pydio `
 
 ### 1.4 SELinux
 
@@ -108,7 +108,7 @@ Install PHP-FPM and some mandatory extensions. In this example, we use PHP versi
 
 `sudo yum install rh-php71-php-fpm rh-php71-php-common rh-php71-php-intl rh-php71-php-gd rh-php71-php-mbstring rh-php71-php-xml rh-php71-php-curl rh-php71-php-opcache `
 
-In next step, we change default Unix **user** for the PHP-FPM worker pool from **apache** to **cell**.
+In next step, we change default Unix **user** for the PHP-FPM worker pool from **apache** to **pydio**.
 
 By default, this service is listening on 9000 port, and we could change it here too if necessary.
 
@@ -120,7 +120,7 @@ sudo vi /etc/opt/rh/rh-php71/php-fpm.d/www.conf
 ; Unix user/group of processes
 ; RPM: apache user chosen to provide access to the same directories as httpd
 ; user = apache
-user = cell
+user = pydio
 ; RPM: Keep a group allowed to write in log dir.
 group = apache
 
@@ -138,10 +138,10 @@ sudo systemctl start rh-php71-php-fpm
 
 After having installed both php-fpm and database services, you can now install and configure Pydio Cells.
 
-Log in or switch to **cell** user. 
+Log in or switch to **pydio** user. 
 
 ```
-wget https://download.pydio.com/pub/cells/release/0.9.0/linux-amd64/cells
+wget https://download.pydio.com/pub/cells/release/0.9.2/linux-amd64/cells
 chmod +x cells
 ```
 
@@ -150,8 +150,8 @@ chmod +x cells
 You have two ways to setup Pydio Cells after launching the first command: by command line or by web. In this how-to, we use the web interface to setup.
 
 ```
-su - cell
-./pydio install
+[root@localhost ~]# su - pydio
+[pydio@localhost ~]$ ./cells install
 Welcome to Pydio Cells installation
 Pydio Cells services will be configured to run on this machine. Make sure to prepare the following data
  - IPs and ports for binding the webserver to outside world
@@ -164,9 +164,9 @@ Use the arrow keys to navigate: ↓ ↑ → ←
   ▸ Browser-based (requires a browser access)
     Command line (performed in this terminal)
 ```
-Select url and port for **pydio cell** service.
+Select url and port for **Cells** service.
 
-> Note: Because pydio cell is launched by an non-root user, so you cannot use any ports less than 1024 in CentOS.
+> Note: Because **Cells** is launched by an non-root user, so you cannot use any ports less than 1024 in CentOS. In order to be able to open 443 or 80 port, please execute this command: `setcap 'cap_net_bind_service=+ep' /home/pydio/cells`
 
 ```
 ✔ Browser-based (requires a browser access)
@@ -178,7 +178,7 @@ Use the arrow keys to navigate: ↓ ↑ → ←
     http://0.0.0.0:8080
 ```
 
-Now you can use a web browser with this address to continue with the setup. At the end, the page will automatically reload and boom ... **Pydio Cells** is working.
+Now you can use a web browser with this address to continue with the setup. At the end, the page will automatically reload and boom ... **Cells** is working.
 
 Next time, please use this command to start pydio:
 
@@ -186,13 +186,13 @@ Next time, please use this command to start pydio:
 
 ### 3.2 Data and configuration files of Pydio Cells
 
-You will find all config files/data in directory home of **cell** user:
+You will find all config files/data in directory home of **pydio** user:
 
-**Config of all services of** **Pydio Cells**: /home/cell/.config/pydio/cells/pydio.json
+**Configuration of all services of** **Cells**: /home/pydio/.config/pydio/cells/pydio.json
 
-**Data**: /home/cell/.config/pydio/cells/data
+**Data**: /home/pydio/.config/pydio/cells/data
 
-**PHP files for frontend**: /home/cell/.config/pydio/cells/static/pydio
+**PHP files for frontend**: /home/pydio/.config/pydio/cells/static/pydio
 
 ## 4 Monitoring Pydio Cells' services by Supervisord
 
@@ -201,8 +201,8 @@ You will find all config files/data in directory home of **cell** user:
 
 ```
 [program:cell]
-command=/home/cell/cells start
-directory=/home/cell       ; directory to cwd to before exec (def no cwd)
+command=/home/pydio/cells start
+directory=/home/pydio       ; directory to cwd to before exec (def no cwd)
 ;umask=022                     ; umask for process (default None)
 ;priority=999                  ; the relative start priority (default 999)
 autostart=true                ; start at supervisord start (default: true)
@@ -214,15 +214,15 @@ stopsignal=INT               ; signal used to kill process (default TERM)
 stopwaitsecs=10               ; max num secs to wait b4 SIGKILL (default 10)
 stopasgroup=false             ; send stop signal to the UNIX process group (default false)
 ;killasgroup=false             ; SIGKILL the UNIX process group (def false)
-user=cell                 ; setuid to this UNIX account to run the program
+user=pydio                 ; setuid to this UNIX account to run the program
 
 redirect_stderr=true          ; redirect proc stderr to stdout (default false)
-stdout_logfile=/home/cell/.config/pydio/cells/logs/cell.out
+stdout_logfile=/home/pydio/.config/pydio/cells/logs/cell.out
 stdout_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
 stdout_logfile_backups=10     ; # of stdout logfile backups (default 10)
 stdout_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
 ;stdout_events_enabled=false   ; emit events on stdout writes (default false)
-stderr_logfile=/home/cell/.config/pydio/cells/logs/cell_err.log        ; stderr log path, NONE for none; default AUTO
+stderr_logfile=/home/pydio/.config/pydio/cells/logs/cell_err.log        ; stderr log path, NONE for none; default AUTO
 ;stderr_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
 ;stderr_logfile_backups=10     ; # of stderr logfile backups (default 10)
 ;stderr_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
@@ -236,9 +236,48 @@ stderr_logfile=/home/cell/.config/pydio/cells/logs/cell_err.log        ; stderr 
 - Start cell program in supervisor: `supervisorctl start cell `
 
 You can test this config by restarting the machine and **Pydio Cells** now is launched by supervisord. To watch the output, try this command:
-`tail -f /home/cell/.config/pydio/cells/logs/cell.out`
+`tail -f /home/pydio/.config/pydio/cells/logs/cell.out`
 
-## 5 Troubleshooting
+## 5 Configuring cells with systemd service
+
+Create new file /etc/systemd/system/cells.service with content:
+
+```
+[Unit]
+Description=Pydio Cells
+Documentation=https://pydio.com
+Wants=network-online.target
+After=network-online.target
+AssertFileIsExecutable=/home/pydio/cells
+[Service]
+WorkingDirectory=/home/pydio/.config/
+User=pydio
+Group=pydio
+PermissionsStartOnly=true
+#ExecStartPre=echo \"Start pydio cells-enterprise service\""
+ExecStart=/home/pydio/cells start
+Restart=on-failure
+StandardOutput=journal
+StandardError=inherit
+LimitNOFILE=65536
+TimeoutStopSec=5
+KillSignal=INT
+SendSIGKILL=yes
+SuccessExitStatus=0
+[Install]
+WantedBy=multi-user.target
+
+```
+
+Then enable cells service:
+`systemctl enable cells `
+`systemctl start cells `
+
+The output of cells service can be seen via journal service
+
+`journalctl -f `
+
+## 6 Troubleshooting
 
 ### Frontend
 
