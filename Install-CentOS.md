@@ -238,7 +238,7 @@ stderr_logfile=/home/pydio/.config/pydio/cells/logs/cell_err.log        ; stderr
 You can test this config by restarting the machine and **Pydio Cells** now is launched by supervisord. To watch the output, try this command:
 `tail -f /home/pydio/.config/pydio/cells/logs/cell.out`
 
-## 5 Configuring cells with systemd service
+## 5 Configure cells with systemd service
 
 Create new file /etc/systemd/system/cells.service with content:
 
